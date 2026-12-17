@@ -1,0 +1,994 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* Section1 Part Start */
+.section1{
+    width: 100%;
+    height: 50px;
+    background-color: #f5fbff;
+}
+
+.head1{
+    width: 80%;
+    height: 50px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.head1 div{
+    width: 50%;
+    margin: auto;
+}
+
+.head1 .icon i{
+    font-size: 18px;
+    padding-right: 13px;
+    opacity: 0.3;
+    cursor: pointer;
+}
+
+.head1 .icon i:hover{
+    color: #5db2ff;
+    opacity: 1;
+    transition: all 0.2s ease;
+}
+
+.type{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+
+.type p{
+    font-size: 14px;
+    margin-right: 30px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    opacity: 0.8;
+    color: rgb(65, 62, 62);
+}
+
+.type span{
+    color: #5db2ff;
+    font-size: 15px;
+    padding: 10px;
+    cursor: pointer;
+}
+/* Section1 Part End */
+
+
+
+/* Header Part Start */
+header{
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+header .nav{
+    width: 90%;
+    height: 80px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.nav .logo{
+    margin: auto 0;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.navbar ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+.navbar ul li{
+    margin-top: 30px;
+    padding: 0 13px;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 15px;
+    color: rgb(77, 74, 74);
+    letter-spacing: .5px;
+    font-weight: 600;
+    opacity: .9;
+}
+
+.navbar ul li a:hover, .navbar ul li a.active{
+    color: #6fb8fc;
+    text-shadow: 0 0 15px 2px #4c93d6;
+    opacity: 1;
+}
+
+.nav .input{
+    margin-top: 15px;
+    margin-right: 10px;
+}
+
+.nav .input input{
+    font-size: 16px;
+    font-weight: 400;
+    padding: 12px 25px;
+    color: white;
+    background-color: #4c93d6;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    cursor: pointer;
+}
+
+.nav input:hover{
+    color: #4c93d6;
+    background-color: white;
+    border-color: #4c93d6;
+    transition: all 0.3s ease;
+}
+/* Header Part End */
+
+
+
+/* Section2 Part Start */
+.section2{
+    width: 100%;
+    height: 600px;
+}
+
+.section2 .banner{
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner img{
+    width: 120%;
+}
+
+.section2 .type1{
+    position: absolute;
+    width: 40%;
+    height: auto;
+    margin-top: -480px;
+    margin-left: 110px;
+}
+
+.type1 h1{
+    font-size: 80px;
+    font-weight: bold;
+    text-transform: capitalize;
+    opacity: 0.85;
+}
+
+.type1 h3{
+    font-size: 65px;
+    font-weight: normal;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.type1 p{
+    font-size: 20px;
+    margin-top: 10px;
+    line-height: 30px;
+    opacity: 0.6;
+}
+.type1 input{
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 600;
+    margin-top: 35px;
+    padding: 20px 45px;
+    color: white;
+    background-color: #4c93d6;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.type1 input:hover{
+    color: #4c93d6;
+    background-color: transparent;
+    border-color: #4c93d6;
+    transition: all 0.3s ease;
+}
+/* Section2 Part End */
+
+
+
+/* Section3 Part Start */
+.section3{
+    width: 100%;
+    height: 320px;
+    background-color: #83C4FF;
+    margin-top: -10px;
+}
+
+.section3 .box{
+    width: 85%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.box i{
+    font-size: 40px;
+    color: #fff;
+    margin-top: 45px;
+    margin-left: 30px;
+    margin-bottom: 25px;
+}
+
+.box h1{
+    font-size: 25px;
+    color: #fff;
+    margin-left: 30px;
+    margin-bottom: 17px;
+}
+
+.box p{
+    width: 90%;
+    font-size: 17px;
+    line-height: 30px;
+    color: #fff;
+    margin-left: 30px;
+    margin-bottom: 25px;
+}
+
+.box input{
+    font-size: 17px;
+    color: #fff;
+    background-color: transparent;
+    margin-left: 30px;
+    padding: 10px 30px;
+    outline: none;
+    border: none;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.box input:hover{
+    color: #4c93d6;
+    background-color: #fff;
+    border-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.box .box2{
+    background-color: #78b2e9;
+}
+/* Section3 Part End */
+
+
+
+
+/* Section4 Part Start */
+.section4{
+    width: 100%;
+    height: 450px;
+    margin: 150px 0;
+}
+
+.section4 .part{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+}
+
+.part div{
+    width: 50%;
+}
+
+.part .p1{
+    position: relative;
+    width: 345px;
+    height: 430px;
+}
+
+.part .p2{
+    position: absolute;
+    width: 345px;
+    height: 415px;
+    margin-top: 120px;
+    margin-left: -110px;
+}
+
+.part h4{
+    font-size: 19px;
+    font-weight: normal;
+    opacity: 0.9;
+    margin-top: 5px;
+    margin-left: 110px;
+}
+
+.part hr{
+    width: 50px;
+    margin-top: 6px;
+    margin-left: 110px;
+}
+
+.part h1{
+    font-size: 40px;
+    font-weight: normal;
+    opacity: 0.9;
+    margin-top: 50px;
+    margin-left: 110px;
+}
+
+.part .p3{
+    width: 80%;
+    font-size: 17px;
+    line-height: 27px;
+    opacity: 0.6;
+    margin-top: 15px;
+    margin-left: 110px;
+    margin-bottom: 35px;
+}
+
+.part p{
+    font-size: 17.5px;
+    opacity: 0.7;
+    margin: 15px 0;
+    margin-left: 110px;
+}
+
+.part span{
+    color: #4c93d6;
+    opacity: 1;
+    padding-right: 15px;
+}
+
+.part input{
+    font-size: 16px;
+    color: #4c93d6;
+    background-color: transparent;
+    margin-top: 30px;
+    margin-left: 110px;
+    padding: 15px 30px;
+    outline: none;
+    border: 1px solid #4c93d6;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.part input:hover{
+    color: #fff;
+    background-color: #4c93d6;
+    border-color: #4c93d6;
+    transition: all 0.3s ease;
+}
+/* Section4 Part End */
+
+
+
+/* Section5 Part Start */
+.section5{
+    width: 100%;
+    height: 1300px;
+    background-color: #f5fbff;
+}
+
+.section5 .main{
+    width: 100%;
+    margin-top: 300px;
+}
+
+.main .main1{
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.main1 h1{
+    font-size: 40px;
+    opacity: 0.9;
+    font-weight: lighter;
+    margin-bottom: 20px;
+}
+
+.main1 p{
+    font-size: 17px;
+    opacity: 0.6;
+    margin: 8px 0;
+}
+
+.main .main2{
+    width: 85%;
+    height: 850px;
+    margin: 0 auto;
+    margin-top: 65px;
+}
+
+.main2 .service1, .service2 {
+    width: 100%;
+    height: 420px;
+    display: flex;
+    flex-direction: row;
+}
+
+.service2{
+    margin-top: 50px;
+}
+
+.service1 div, .service2 div{
+    width: 31%;
+    height: auto;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0.7);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    overflow: hidden;
+}
+
+.service1 div .pic{
+    width: 100%;
+    height: 240px;
+}
+
+.service1 .pic img{
+    width: 100%;
+    height: 240px;
+}
+
+.service1 div:hover img{
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+
+.service2 div .pic{
+    width: 100%;
+    height: 240px;
+}
+
+.service2 .pic img{
+    width: 100%;
+    height: 240px;
+}
+
+.service2 div:hover img{
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+
+.main2 h1{
+    font-size: 25px;
+    font-weight: normal;
+    opacity: 0.9;
+    margin-top: 20px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+.main2 h1:hover{
+    color: #5db2ff;
+    transition: all 0.3s ease;
+}
+
+.main2 p{
+    font-size: 16px;
+    line-height: 28px;
+    word-spacing: .5px;
+    opacity: 0.6;
+    width: 80%;
+    margin-top: 13px;
+    margin-left: 30px;
+}
+
+.main2 a{
+    position: absolute;
+    color: #5db2ff;
+    font-size: 16px;
+    margin-left: 30px;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.main2 a:hover{
+    color: #5db2ff;
+    text-decoration: underline;
+    transition: all 0.3s ease;
+}
+/* Section5 Part End */
+
+
+
+/* Section6 Part Start */
+.section6{
+    width: 100%;
+    height: 620px;
+}
+
+.section6 .face{
+    width: 100%;
+    height: 620px;
+    background-color: black;
+    position: relative;
+}
+
+.section6 .face img{
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    opacity: 0.6;
+}
+
+.section6 .face1{
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    margin-top: -34%;
+}
+
+.section6 .face1 i{
+    font-size: 80px;
+    color: white;
+}
+
+.section6 .face1 p{
+    font-size: 20px;
+    margin-top: 20px;
+    line-height: 35px;
+    color: white;
+}
+
+.section6 .face1 hr{
+    width: 80px;
+    margin: 0 auto;
+    margin-top: 40px;
+    color: white;
+}
+
+.section6 .face1 h4{
+    font-size: 13px;
+    text-transform: uppercase;
+    word-spacing: 1px;
+    color: white;
+    margin-top: 20px;
+}
+/* Section6 Part End */
+
+
+
+/* Section7 Part Start */
+.section7{
+    width: 100%;
+    height: auto;
+}
+
+.section7 .mytab{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    background-color: #f5fbff;
+}
+
+.mytab input[type="radio"]{
+    display: none;
+}
+
+.mytab label{
+    position: relative;
+    font-size: 20px;
+    left: 200px;
+    padding: 40px 120px 40px 40px;
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.mytab .tab{
+    width: 100%;
+    height: auto;
+    order: 1;
+    background-color: white;
+    display: none;
+}
+
+.tab div{
+    position: relative;
+    width: 44%;
+    height: 550px;
+    left: 100px;
+    padding: 50px 0px;
+    float: left;
+    box-shadow: 0 1px .5px rgba(0, 0, 0, 0.2);
+}
+
+.tab div i{
+    font-size: 70px;
+    color: #5db2ff;
+    margin-top: 100px;
+    margin-left: 60px;
+}
+
+.tab div h3{
+    font-size: 25px;
+    font-weight: normal;
+    margin-top: 20px;
+    margin-left: 60px;
+    opacity: 0.9;
+}
+
+.tab div p{
+    width: 90%;
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 15px;
+    margin-left: 60px;
+    opacity: 0.6;
+}
+
+.tab div img{
+    width: 500px;
+    height: 440px;
+    margin-left: 60px;
+    object-fit: cover;
+}
+
+.mytab input[type="radio"]:checked + label + .tab {
+    display: block;
+}
+
+.mytab input[type="radio"]:checked + label {
+    background-color: white;
+}
+/* Section7 Part End */
+
+
+
+/* Section8 Part Start */
+.section8{
+    width: 100%;
+    height: auto;
+    margin-top: 250px;
+}
+
+.section8 .text{
+    width: 100%;
+    height: auto;
+}
+
+.text h1{
+    font-size: 35px;
+    font-weight: normal;
+    margin-left: 110px;
+}
+
+.section8 .img{
+    width: 85%;
+    height: auto;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img .pic {
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    overflow: hidden;
+}
+
+.pic div{
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.pic img{
+    width: 262px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.pic h1{
+    font-size: 25px;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+.pic p{
+    font-size: 14px;
+    opacity: 0.6;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.img .pic:hover{
+    color: white;
+    background-color: #5db2ff;
+    transition: all 0.4s ease;
+}
+
+.img .pic:hover p{
+    opacity: 1;
+    transition: all  0.4s ease;
+}
+
+.img .pic:hover img{
+    transform: scale(1.05);
+    transition: all 0.4s ease;
+}
+/* Section8 Part End */
+
+
+
+/* Section9 Part Start */
+.section9{
+    width: 100%;
+    height: auto;
+    margin-top: 100px;
+}
+
+.section9 .bot{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.bot1, .bot2{
+    width: 50%;
+}
+
+.bot1{
+    background-color: #4c93d6;
+    position: relative;
+}
+
+.bot1 img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    opacity:0.2;
+}
+
+.bot2{
+    background-color: #4c93d6;
+    position: relative;
+}
+
+.bot2 img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    opacity:0.2;
+}
+
+.bot h2{
+    font-size: 20px;
+    font-weight: normal;
+    color: white;
+    position: absolute;
+    margin-top: -150px;
+    margin-left: 80px;
+}
+
+.bot p{
+    font-size: 14px;
+    color: white;
+    position: absolute;
+    margin-top: -110px;
+    margin-left: 80px;
+}
+
+.bot input{
+    font-size: 15px;
+    color: white;
+    background-color: transparent;
+    position: absolute;
+    margin-top: -140px;
+    margin-left: 380px;
+    padding: 12px 30px;
+    outline: none;
+    border: none;
+    border-radius: 30px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.bot input:hover{
+    color: #4c93d6;
+    background-color: white;
+    transition: all 0.5s ease;
+}
+/* Section9 Part End */
+
+
+
+/* Footer Part Start */
+footer{
+    width: 100%;
+    background-color: #1f1f1f;
+}
+
+footer .foot{
+    width: 85%;
+    height: 520px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.foot1{
+    width: 40%;
+    margin: auto 0;
+}
+
+.foot1 img{
+    cursor: pointer;
+}
+
+.foot1 p{
+    width: 80%;
+    font-size: 16px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    color: #fff;
+    padding: 50px 0;
+    opacity: 0.6;
+}
+
+.foot1 i{
+    font-size: 18px;
+    color: #bababa;
+    background-color: #707070;
+    padding: 16px;
+    margin-right: 8px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.foot1 i:hover{
+    color: #fff;
+    transition: all .2s ease;
+}
+
+.foot2{
+    width: 17%;
+    margin: 150px 0;
+}
+
+.foot2 h2{
+    font-size: 25px;
+    font-weight: normal;
+    color: #fff;
+    margin-bottom: 35px;
+    opacity: 0.9;
+}
+
+.foot2 ul {
+    list-style: none;
+}
+
+.foot2 li{
+    padding: 12px 0;
+}
+
+.foot2 a{
+    font-size: 16px;
+    color: #fff;
+    opacity: 0.6;
+    text-decoration: none;
+}
+
+.foot3{
+    width: 15%;
+    margin: 150px 0;
+}
+
+.foot3 h2{
+    font-size: 25px;
+    font-weight: normal;
+    color: #fff;
+    margin-bottom: 35px;
+    opacity: 0.9;
+}
+
+.foot3 ul {
+    list-style: none;
+}
+
+.foot3 li{
+    padding: 12px 0;
+}
+
+.foot3 a{
+    font-size: 16px;
+    color: #fff;
+    opacity: 0.6;
+    text-decoration: none;
+}
+
+.foot4{
+    width: 20%;
+    margin: 150px 0;
+}
+
+.foot4 h2{
+    font-size: 25px;
+    font-weight: normal;
+    color: #fff;
+    margin-bottom: 35px;
+    opacity: 0.9;
+}
+
+.foot4 p{
+    font-size: 16px;
+    word-spacing: 2px;
+    color: #fff;
+    line-height: 30px;
+    opacity: 0.6;
+}
+
+.foot a:hover{
+    color: #34dffd;
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+/* Footer Part End */
+
+
+
+/* Section10 Part Start */
+.section10{
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    position: relative;
+}
+
+.section10 div{
+    width: 100%;
+    position: absolute;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.section10 p{
+    font-size: 17px;
+    text-align: center;
+    color: #fff;
+}
+
+.section10 span{
+    font-size: 18px;
+    padding: 0 3px;
+    text-transform: capitalize;
+    color: #4c93d6;
+}
+/* Section10 Part End */
+
+
+
